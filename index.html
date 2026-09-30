@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio 2030 — MJ Ngon, développeur logiciel et ingénieur IA au Cameroun.">
+  <title>MJ Ngon — Software Developer & AI Engineer</title>
+  <style>
+    :root{--bg:#080b12;--card:#101622;--text:#eef2ff;--muted:#9aa6bd;--line:#20293a;--accent:#7c5cff;--accent2:#22d3ee;--max:1120px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{max-width:var(--max);margin:auto;padding:0 24px}
+    nav{position:sticky;top:0;z-index:20;background:rgba(8,11,18,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav .inner{height:70px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;font-size:1.15rem}.logo span{color:var(--accent2)}
+    nav ul{display:flex;gap:26px;list-style:none;color:var(--muted);font-size:.92rem}
+    nav a:hover{color:var(--text)}
+    .hero{min-height:calc(100vh - 70px);display:grid;place-items:center;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(124,92,255,.2),transparent 65%);top:-180px;right:-100px}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:70px;align-items:center;position:relative}
+    .eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:18px}
+    h1{font-size:clamp(3rem,7vw,6rem);line-height:.95;letter-spacing:-.06em;margin-bottom:24px}
+    h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;color:transparent}
+    .hero p{font-size:1.15rem;color:var(--muted);max-width:650px}
+    .buttons{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border:1px solid var(--line);border-radius:10px;font-weight:700}
+    .btn.primary{background:var(--text);color:#090c13}.btn:hover{transform:translateY(-2px)}
+    .terminal{background:#0d121d;border:1px solid var(--line);border-radius:18px;box-shadow:0 25px 70px rgba(0,0,0,.35);overflow:hidden}
+    .dots{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;gap:7px}.dots i{width:9px;height:9px;border-radius:50%;background:#394357}
+    pre{padding:22px;font-size:.85rem;color:#b8c4d9;overflow:auto}.key{color:#8be9fd}.str{color:#a7f3d0}.num{color:#f9a8d4}
+    section{padding:105px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:42px}.section-head p{color:var(--muted);margin-top:8px}
+    h2{font-size:2.2rem;letter-spacing:-.04em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#111827,#0d121c);border:1px solid var(--line);border-radius:16px;padding:25px}
+    .card h3{margin:10px 0 8px}.card p{color:var(--muted);font-size:.94rem}
+    .tag{display:inline-block;padding:5px 9px;border-radius:999px;background:#182134;color:#b9c7df;font-size:.75rem;margin:4px 4px 0 0}
+    .project{min-height:250px;display:flex;flex-direction:column}.project .tags{margin-top:auto;padding-top:20px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    .stat{background:var(--card);padding:28px}.stat strong{font-size:2.2rem;display:block}.stat span{color:var(--muted);font-size:.88rem}
+    .timeline{border-left:1px solid var(--line);padding-left:28px}.event{position:relative;margin-bottom:32px}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent2);left:-33px;top:8px}.event small{color:var(--accent2)}.event p{color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{border:1px solid var(--line);padding:18px;border-radius:12px}.bar{height:5px;background:#202a3c;border-radius:10px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{background:var(--card);border:1px solid var(--line);padding:28px;border-radius:16px}.contact a{color:var(--accent2)}
+    footer{padding:30px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+    @media(max-width:800px){nav ul{display:none}.hero-grid,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr}.hero{padding:80px 0}h1{font-size:3.5rem}}
+  </style>
+</head>
+<body>
+<nav><div class="inner container"><a class="logo" href="#">MJ<span>.</span></a><ul>
+<li><a href="#about">À propos</a></li><li><a href="#projects">Projets</a></li><li><a href="#skills">Compétences</a></li><li><a href="#journey">Parcours</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<header class="hero"><div class="container hero-grid">
+<div><div class="eyebrow">Software Developer · AI · Cloud · Cybersecurity</div>
+<h1>Je construis des<br><span>solutions utiles.</span></h1>
+<p>Je suis MJ Ngon, développeur logiciel basé au Cameroun. Je conçois des produits numériques, des systèmes intelligents et des outils accessibles qui transforment des problèmes réels en solutions concrètes.</p>
+<div class="buttons"><a class="btn primary" href="#projects">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div></div>
+<div class="terminal"><div class="dots"><i></i><i></i><i></i></div><pre>{
+  <span class="key">"name"</span>: <span class="str">"MJ Ngon"</span>,
+  <span class="key">"role"</span>: <span class="str">"Software Developer"</span>,
+  <span class="key">"location"</span>: <span class="str">"Cameroon 🇨🇲"</span>,
+  <span class="key">"focus"</span>: [
+    <span class="str">"AI"</span>,
+    <span class="str">"Cloud"</span>,
+    <span class="str">"Cybersecurity"</span>
+  ],
+  <span class="key">"year"</span>: <span class="num">2026</span>
+}</pre></div>
+</div></header>
+
+<section id="about"><div class="container">
+<div class="section-head"><h2>À propos</h2><p>Un profil construit autour de la curiosité, du code et de l'impact.</p></div>
+<div class="grid">
+<div class="card"><div>01</div><h3>Développement</h3><p>Architecture d'applications, APIs, automatisation et interfaces web modernes avec une attention particulière portée à la qualité du code.</p></div>
+<div class="card"><div>02</div><h3>Intelligence artificielle</h3><p>Intégration de modèles IA dans des produits réels : assistants, recherche documentaire, automatisation et analyse de données.</p></div>
+<div class="card"><div>03</div><h3>Vision produit</h3><p>Je pars du problème avant de choisir la technologie, avec l'objectif de créer des solutions simples, utiles et déployables.</p></div>
+</div>
+</div></section>
+
+<section><div class="container"><div class="stats">
+<div class="stat"><strong>10+</strong><span>projets livrés</span></div><div class="stat"><strong>2</strong><span>projets open source</span></div><div class="stat"><strong>4+</strong><span>ans d'expérience</span></div><div class="stat"><strong>🇨🇲</strong><span>base au Cameroun</span></div>
+</div></div></section>
+
+<section id="projects"><div class="container">
+<div class="section-head"><h2>Projets sélectionnés</h2></div>
+<div class="grid">
+<article class="card project"><div><span class="tag">IA</span><span class="tag">Python</span><h3>AfriKnowledge AI</h3><p>Assistant de recherche capable d'interroger des documents et ressources locales, avec citations et recherche sémantique.</p></div><div class="tags"><span class="tag">FastAPI</span><span class="tag">LLM</span><span class="tag">PostgreSQL</span></div></article>
+<article class="card project"><div><span class="tag">Fintech</span><span class="tag">API</span><h3>PayLink Africa</h3><p>Prototype d'infrastructure permettant de simplifier les paiements transfrontaliers pour les indépendants africains.</p></div><div class="tags"><span class="tag">REST API</span><span class="tag">Cloud</span><span class="tag">Security</span></div></article>
+<article class="card project"><div><span class="tag">Cloud</span><span class="tag">DevOps</span><h3>DeployLab</h3><p>Plateforme pédagogique qui automatise le déploiement de projets étudiants et explique chaque étape de l'infrastructure.</p></div><div class="tags"><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Linux</span></div></article>
+<article class="card project"><div><span class="tag">Éducation</span><span class="tag">Web</span><h3>StudyFlow</h3><p>Outil d'organisation des études combinant planification, fiches de révision et fonctions d'assistance IA.</p></div><div class="tags"><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">UX</span></div></article>
+<article class="card project"><div><span class="tag">Cyber</span><span class="tag">Python</span><h3>SecLens</h3><p>Laboratoire d'apprentissage de la cybersécurité avec environnements isolés et exercices guidés.</p></div><div class="tags"><span class="tag">Networking</span><span class="tag">Linux</span><span class="tag">Security</span></div></article>
+<article class="card project"><div><span class="tag">Open Source</span><span class="tag">Community</span><h3>Cameroon Dev Hub</h3><p>Ressources et outils open source destinés aux développeurs camerounais et africains souhaitant progresser ensemble.</p></div><div class="tags"><span class="tag">GitHub</span><span class="tag">Docs</span><span class="tag">Community</span></div></article>
+</div></div></section>
+
+<section id="skills"><div class="container">
+<div class="section-head"><h2>Stack technique</h2></div>
+<div class="skills">
+<div class="skill"><b>Python</b><div class="bar"><i style="width:92%"></i></div></div>
+<div class="skill"><b>JavaScript / TypeScript</b><div class="bar"><i style="width:85%"></i></div></div>
+<div class="skill"><b>Backend & APIs</b><div class="bar"><i style="width:90%"></i></div></div>
+<div class="skill"><b>IA / Machine Learning</b><div class="bar"><i style="width:82%"></i></div></div>
+<div class="skill"><b>Cloud & DevOps</b><div class="bar"><i style="width:78%"></i></div></div>
+<div class="skill"><b>Linux & Réseaux</b><div class="bar"><i style="width:80%"></i></div></div>
+</div></div></section>
+
+<section id="journey"><div class="container">
+<div class="section-head"><h2>Parcours</h2><p>Projection de carrière sur quatre ans.</p></div>
+<div class="timeline">
+<div class="event"><small>2023</small><h3>Fondations</h3><p>Approfondissement de Python, développement web, réseaux, Linux et culture informatique.</p></div>
+<div class="event"><small>2024</small><h3>Spécialisation</h3><p>Développement de projets complets, premières expériences freelance et montée en compétence en cloud et cybersécurité.</p></div>
+<div class="event"><small>2025</small><h3>Professionnalisation</h3><p>Projets plus ambitieux, travail en équipe, contributions open source et construction d'une expertise IA/backend.</p></div>
+<div class="event"><small>2026</small><h3>Software Developer · AI Engineer</h3><p>Création de solutions numériques orientées problèmes réels, avec une ambition : construire depuis l'Afrique des produits capables d'avoir un impact international.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="container">
+<div class="section-head"><h2>Construisons quelque chose.</h2><p>Disponible pour des projets, collaborations et opportunités techniques.</p></div>
+<div class="contact"><div class="contact-box"><h3>Contact</h3><p style="margin-top:12px;color:var(--muted)">📧 <a href="mailto:hello@mjngon.dev">mjngon8@gmail.com</a><br>💻 <a href="#">+237 671 742 965</a><br></p></div>
+<div class="contact-box"><h3>Ce que je recherche</h3><p style="margin-top:12px;color:var(--muted)">Projets logiciels, IA appliquée, backend, cloud, open source et collaborations avec des équipes qui construisent des produits utiles.</p></div></div>
+</div></section>
+
+<footer><div class="container">© 2026 MJ Ngon</div></footer>
+</body></html>
